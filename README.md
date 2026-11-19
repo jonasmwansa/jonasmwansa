@@ -45,7 +45,6 @@ I currently design and operate backend services supporting **national-scale plat
 
 ## 🧠 Currently Exploring
 
-- ⚡ Go (Golang) for concurrency and backend performance
 - 🐳 Docker & containerized deployments
 - ☁️ Scalable system design & distributed systems
 
