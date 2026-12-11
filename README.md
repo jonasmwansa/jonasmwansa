@@ -17,7 +17,7 @@
 
 Full Stack Software Engineer focused on building **scalable Python systems** for real-world, high-impact applications.
 
-I currently design and operate backend services supporting **national-scale platforms** serving over **1 million users**, including systems processing **ZMW 17M+ in transactions**.
+I currently design and operate backend services supporting **national-scale platforms** serving over **1 million users**, including systems processing **ZMW 30M+ in transactions**.
 
 ---
 
